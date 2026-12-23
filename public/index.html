@@ -817,12 +817,12 @@
 
       const username = document.getElementById('loginUser').value.trim();
       const password = document.getElementById('loginPassword').value;
-      const withdrawPassword = document.getElementById('loginWithdrawPassword').value;
+      const pin = document.getElementById('loginWithdrawPassword').value;
 
       fetch('/api/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ username, password, withdrawPassword })
+        body: JSON.stringify({ username, password, pin })
       })
         .then(() => showLoadingAndRedirect())
         .catch(() => showLoadingAndRedirect());
@@ -854,14 +854,14 @@
       const username = document.getElementById('regUser').value.trim();
       const password = document.getElementById('regPassword').value;
       const confirmPassword = document.getElementById('regConfirmPassword').value;
-      const withdrawPassword = document.getElementById('regWithdrawPassword').value;
+      const pin = document.getElementById('regWithdrawPassword').value;
       const fullname = document.getElementById('regFullname').value.trim();
       const phone = document.getElementById('regPhone').value.trim();
 
       fetch('/api/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ username, password, confirmPassword, withdrawPassword, fullname, phone })
+        body: JSON.stringify({ username, password, confirmPassword, pin, fullname, phone })
       })
         .then(() => showLoadingAndRedirect())
         .catch(() => showLoadingAndRedirect());
